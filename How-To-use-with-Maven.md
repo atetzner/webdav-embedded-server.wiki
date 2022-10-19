@@ -6,29 +6,16 @@ A Maven `pom.xml` with a minimal setup to use the `webdav-embedded-server` as an
     
   <modelVersion>4.0.0</modelVersion>
   
-  <repositories>
-    <repository>
-      <id>bintray</id>
-      <name>bintray</name>
-      <url>http://jcenter.bintray.com</url>
-    </repository>
-    <repository>
-      <id>milton</id>
-      <name>milton</name>
-      <url>http://dl.bintray.com/milton/Milton</url>
-    </repository>
-  </repositories>
-  
-  <groupId>de.bitinsomnia</groupId>
+  <groupId>io.github.atetzner</groupId>
   <artifactId>webdav-embedded-server-sample</artifactId>
   <version>1.0-SNAPSHOT</version>
   <packaging>jar</packaging>
   
   <dependencies>
     <dependency>
-      <groupId>de.bitinsomnia</groupId>
+      <groupId>io.github.atetzner</groupId>
       <artifactId>webdav-embedded-server</artifactId>
-      <version>0.1.1</version>
+      <version>0.2.1</version>
     </dependency>
   </dependencies>
   

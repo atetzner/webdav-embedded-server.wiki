@@ -3,14 +3,7 @@ A Gradle `build.gradle` with a minimal setup to use the `webdav-embedded-server`
 ```gradle
 apply plugin: 'java'
 
-repositories {
-    jcenter()
-    maven {
-        url "http://dl.bintray.com/milton/Milton"
-    }
-}
-
 dependencies {
-    compile 'de.bitinsomnia:webdav-embedded-server:0.1.1'
+    implementation 'io.github.atetzner:webdav-embedded-server:0.2.1'
 }
 ```

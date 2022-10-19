@@ -10,10 +10,10 @@ Note that this server in its current state is **not for productive usage**. Inst
 ## How To use as standalone program
 Since version 0.1.2 a "fat-jar" version of `webdav-embedded-server` is available. This version is a JAR file that contains all dependencies required to directly start `webdav-embedded-server` without further dependencies.
 
-To use this version, download the JAR file with the prefix `-all.jar` from the [Releases page](https://github.com/TheMagican/webdav-embedded-server/releases) and execute the file with the following command (replace JAR filename if necessary):
+To use this version, download the JAR file with the prefix `-fatjar.jar` from the [Releases page](https://github.com/atetzner/webdav-embedded-server/releases) and execute the file with the following command (replace JAR filename if necessary):
 
 ```bash
-java -jar webdav-embedded-server-0.1.2-all.jar
+java -jar webdav-embedded-server-0.2.1-all.jar
 ```
 
 ## How To use as external library
